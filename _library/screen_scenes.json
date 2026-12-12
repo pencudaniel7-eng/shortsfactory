@@ -1,0 +1,2730 @@
+[
+  {
+    "name": "shop_orders",
+    "kind": "stats",
+    "title": "Store - Today",
+    "seconds": 6,
+    "tags": [
+      "shop",
+      "store",
+      "orders",
+      "sales",
+      "online",
+      "ecommerce",
+      "products",
+      "customers",
+      "today",
+      "business"
+    ],
+    "value": "148",
+    "label": "orders today",
+    "delta": "+23% vs last Tuesday",
+    "tone": "good",
+    "bars": [
+      [
+        "Mon",
+        96
+      ],
+      [
+        "Tue",
+        118
+      ],
+      [
+        "Wed",
+        104
+      ],
+      [
+        "Thu",
+        131
+      ],
+      [
+        "Fri",
+        148
+      ]
+    ]
+  },
+  {
+    "name": "order_list",
+    "kind": "table",
+    "title": "Orders",
+    "seconds": 6,
+    "tags": [
+      "orders",
+      "shop",
+      "store",
+      "shipping",
+      "packed",
+      "customers",
+      "ecommerce",
+      "sales",
+      "delivery"
+    ],
+    "columns": [
+      "order",
+      "item",
+      "total",
+      "status"
+    ],
+    "rows": [
+      [
+        "#1042",
+        "sneakers",
+        "$89",
+        "paid"
+      ],
+      [
+        "#1043",
+        "hoodie",
+        "$54",
+        "packed"
+      ],
+      [
+        "#1044",
+        "cap",
+        "$22",
+        "shipped"
+      ],
+      [
+        "#1045",
+        "backpack",
+        "$76",
+        "paid"
+      ]
+    ],
+    "badge": "4 new",
+    "badge_tone": "good"
+  },
+  {
+    "name": "cart_reminder",
+    "kind": "notifications",
+    "title": "Lock screen",
+    "seconds": 6,
+    "tags": [
+      "cart",
+      "checkout",
+      "abandoned",
+      "shopping",
+      "wishlist",
+      "price",
+      "discount",
+      "customers",
+      "ecommerce"
+    ],
+    "cards": [
+      [
+        "Shop",
+        "Still thinking it over?",
+        "You left 2 items in your cart. They are still waiting.",
+        "2m ago"
+      ],
+      [
+        "Shop",
+        "Price drop",
+        "An item on your wishlist is now 15% off.",
+        "1h ago"
+      ]
+    ]
+  },
+  {
+    "name": "product_search",
+    "kind": "search",
+    "title": "Search",
+    "seconds": 6,
+    "tags": [
+      "search",
+      "product",
+      "shoes",
+      "shopping",
+      "online",
+      "store",
+      "find",
+      "buy"
+    ],
+    "query": "running shoes women",
+    "results": [
+      [
+        "Trail Runner Pro",
+        "Lightweight, waterproof - 4.8 stars"
+      ],
+      [
+        "Road Glide 2",
+        "Cushioned daily trainer - 4.6 stars"
+      ],
+      [
+        "Tempo Flex",
+        "Breathable mesh, wide fit - 4.7 stars"
+      ]
+    ]
+  },
+  {
+    "name": "revenue_week",
+    "kind": "stats",
+    "title": "Sales this week",
+    "seconds": 6,
+    "tags": [
+      "sales",
+      "revenue",
+      "money",
+      "income",
+      "business",
+      "growth",
+      "week",
+      "store"
+    ],
+    "value": "$3,240",
+    "label": "revenue",
+    "delta": "+18% on last week",
+    "tone": "good",
+    "bars": [
+      [
+        "Mon",
+        380
+      ],
+      [
+        "Tue",
+        420
+      ],
+      [
+        "Wed",
+        510
+      ],
+      [
+        "Thu",
+        690
+      ],
+      [
+        "Fri",
+        1240
+      ]
+    ]
+  },
+  {
+    "name": "inventory",
+    "kind": "table",
+    "title": "Inventory",
+    "seconds": 6,
+    "tags": [
+      "inventory",
+      "stock",
+      "products",
+      "restock",
+      "warehouse",
+      "shop",
+      "business"
+    ],
+    "columns": [
+      "product",
+      "stock",
+      "status"
+    ],
+    "rows": [
+      [
+        "Oat latte mix",
+        "42",
+        "ok"
+      ],
+      [
+        "Glass bottle",
+        "6",
+        "low"
+      ],
+      [
+        "Tote bag",
+        "18",
+        "ok"
+      ],
+      [
+        "Gift card",
+        "0",
+        "out"
+      ]
+    ],
+    "badge": "2 need restock",
+    "badge_tone": "danger"
+  },
+  {
+    "name": "customer_chat",
+    "kind": "chat",
+    "title": "Customer",
+    "seconds": 7,
+    "tags": [
+      "customer",
+      "chat",
+      "message",
+      "support",
+      "shipping",
+      "order",
+      "question",
+      "reply",
+      "business"
+    ],
+    "messages": [
+      [
+        "them",
+        "Hi! Do you ship to Canada?"
+      ],
+      [
+        "me",
+        "We do - 3 to 5 working days."
+      ],
+      [
+        "them",
+        "Perfect. Is shipping free?"
+      ],
+      [
+        "me",
+        "Free on orders over $50."
+      ],
+      [
+        "them",
+        "Ordering now, thanks!"
+      ]
+    ]
+  },
+  {
+    "name": "review_alerts",
+    "kind": "notifications",
+    "title": "Lock screen",
+    "seconds": 6,
+    "tags": [
+      "review",
+      "reviews",
+      "stars",
+      "rating",
+      "customers",
+      "feedback",
+      "happy",
+      "business"
+    ],
+    "cards": [
+      [
+        "Reviews",
+        "New 5-star review",
+        "“Fast delivery, and it looks even better in person.”",
+        "now"
+      ],
+      [
+        "Reviews",
+        "New 5-star review",
+        "“Friendly service, will order again.”",
+        "3h ago"
+      ]
+    ]
+  },
+  {
+    "name": "kitchen_prep",
+    "kind": "checklist",
+    "title": "Today's prep",
+    "seconds": 6,
+    "tags": [
+      "restaurant",
+      "kitchen",
+      "prep",
+      "food",
+      "cooking",
+      "chef",
+      "menu",
+      "daily"
+    ],
+    "items": [
+      [
+        "Dough for 40 pizzas",
+        true
+      ],
+      [
+        "Slice the vegetables",
+        true
+      ],
+      [
+        "Make the tomato sauce",
+        true
+      ],
+      [
+        "Check the walk-in fridge",
+        true
+      ],
+      [
+        "Set the tables",
+        false
+      ]
+    ]
+  },
+  {
+    "name": "reservations",
+    "kind": "table",
+    "title": "Reservations - Friday",
+    "seconds": 6,
+    "tags": [
+      "restaurant",
+      "booking",
+      "reservation",
+      "table",
+      "dinner",
+      "friday",
+      "guests"
+    ],
+    "columns": [
+      "time",
+      "name",
+      "guests"
+    ],
+    "rows": [
+      [
+        "18:30",
+        "Martin",
+        "2"
+      ],
+      [
+        "19:00",
+        "Ana",
+        "4"
+      ],
+      [
+        "19:30",
+        "Leo",
+        "6"
+      ],
+      [
+        "20:15",
+        "Priya",
+        "2"
+      ],
+      [
+        "21:00",
+        "Sam",
+        "3"
+      ]
+    ],
+    "badge": "fully booked",
+    "badge_tone": "good"
+  },
+  {
+    "name": "delivery_orders",
+    "kind": "notifications",
+    "title": "Lock screen",
+    "seconds": 6,
+    "tags": [
+      "delivery",
+      "food",
+      "order",
+      "restaurant",
+      "takeaway",
+      "kitchen",
+      "busy"
+    ],
+    "cards": [
+      [
+        "Delivery",
+        "New order #218",
+        "2x Margherita, 1x Tiramisu",
+        "now"
+      ],
+      [
+        "Delivery",
+        "New order #219",
+        "1x Carbonara, 2x Lemonade",
+        "1m ago"
+      ],
+      [
+        "Delivery",
+        "Rider arriving",
+        "Order #217 is ready for pickup",
+        "4m ago"
+      ]
+    ]
+  },
+  {
+    "name": "recipe_steps",
+    "kind": "checklist",
+    "title": "Roast potatoes",
+    "seconds": 6,
+    "tags": [
+      "recipe",
+      "cooking",
+      "potatoes",
+      "kitchen",
+      "food",
+      "dinner",
+      "steps"
+    ],
+    "items": [
+      [
+        "Boil for 10 minutes",
+        true
+      ],
+      [
+        "Drain and shake the pot",
+        true
+      ],
+      [
+        "Heat the oil",
+        true
+      ],
+      [
+        "Single layer on the tray",
+        true
+      ],
+      [
+        "45 minutes, hot oven",
+        false
+      ]
+    ]
+  },
+  {
+    "name": "table_booking_chat",
+    "kind": "chat",
+    "title": "Bella Cucina",
+    "seconds": 6,
+    "tags": [
+      "restaurant",
+      "booking",
+      "table",
+      "dinner",
+      "reservation",
+      "chat",
+      "message",
+      "tonight"
+    ],
+    "messages": [
+      [
+        "them",
+        "Hi, any table for 4 tonight?"
+      ],
+      [
+        "me",
+        "We have 8pm by the window."
+      ],
+      [
+        "them",
+        "Perfect, book it please!"
+      ],
+      [
+        "me",
+        "Done - see you at 8."
+      ]
+    ]
+  },
+  {
+    "name": "food_search",
+    "kind": "search",
+    "title": "Search",
+    "seconds": 6,
+    "tags": [
+      "search",
+      "restaurant",
+      "pizza",
+      "food",
+      "near",
+      "open",
+      "local",
+      "find"
+    ],
+    "query": "pizza near me open now",
+    "results": [
+      [
+        "Bella Cucina",
+        "Italian - 0.4 km - open until 23:00"
+      ],
+      [
+        "Slice House",
+        "Pizza - 0.9 km - open until 22:30"
+      ],
+      [
+        "Forno Rosso",
+        "Wood-fired - 1.2 km - open until 23:30"
+      ]
+    ]
+  },
+  {
+    "name": "workout_plan",
+    "kind": "checklist",
+    "title": "Leg day",
+    "seconds": 6,
+    "tags": [
+      "workout",
+      "gym",
+      "fitness",
+      "exercise",
+      "training",
+      "legs",
+      "warm",
+      "squats"
+    ],
+    "items": [
+      [
+        "Warm up - 2 minutes",
+        true
+      ],
+      [
+        "Squats 4 x 8",
+        true
+      ],
+      [
+        "Lunges 3 x 10",
+        true
+      ],
+      [
+        "Leg press 3 x 12",
+        true
+      ],
+      [
+        "Stretch - 5 minutes",
+        false
+      ]
+    ]
+  },
+  {
+    "name": "steps_today",
+    "kind": "stats",
+    "title": "Activity",
+    "seconds": 6,
+    "tags": [
+      "steps",
+      "walking",
+      "activity",
+      "fitness",
+      "health",
+      "goal",
+      "daily"
+    ],
+    "value": "10,482",
+    "label": "steps today",
+    "delta": "goal reached",
+    "tone": "good",
+    "bars": [
+      [
+        "Mon",
+        7400
+      ],
+      [
+        "Tue",
+        9100
+      ],
+      [
+        "Wed",
+        6200
+      ],
+      [
+        "Thu",
+        8800
+      ],
+      [
+        "Fri",
+        10482
+      ]
+    ]
+  },
+  {
+    "name": "coach_chat",
+    "kind": "chat",
+    "title": "Coach",
+    "seconds": 7,
+    "tags": [
+      "coach",
+      "fitness",
+      "training",
+      "client",
+      "chat",
+      "gym",
+      "workout",
+      "message"
+    ],
+    "messages": [
+      [
+        "them",
+        "How did the session feel?"
+      ],
+      [
+        "me",
+        "Legs are wrecked but good!"
+      ],
+      [
+        "them",
+        "Perfect. Stretch tonight."
+      ],
+      [
+        "them",
+        "Tomorrow: upper body, 45 min."
+      ],
+      [
+        "me",
+        "See you at 7!"
+      ]
+    ]
+  },
+  {
+    "name": "gym_classes",
+    "kind": "table",
+    "title": "Classes - Monday",
+    "seconds": 6,
+    "tags": [
+      "gym",
+      "classes",
+      "schedule",
+      "yoga",
+      "spin",
+      "boxing",
+      "fitness",
+      "booking"
+    ],
+    "columns": [
+      "time",
+      "class",
+      "spots"
+    ],
+    "rows": [
+      [
+        "07:00",
+        "Spin",
+        "3 left"
+      ],
+      [
+        "12:30",
+        "HIIT",
+        "full"
+      ],
+      [
+        "18:00",
+        "Yoga",
+        "8 left"
+      ],
+      [
+        "19:30",
+        "Boxing",
+        "2 left"
+      ]
+    ],
+    "badge": "book now",
+    "badge_tone": "info"
+  },
+  {
+    "name": "move_reminders",
+    "kind": "notifications",
+    "title": "Lock screen",
+    "seconds": 6,
+    "tags": [
+      "health",
+      "fitness",
+      "move",
+      "walk",
+      "goal",
+      "reminder",
+      "activity"
+    ],
+    "cards": [
+      [
+        "Fitness",
+        "Time to move",
+        "You have been sitting for an hour. Take a short walk.",
+        "now"
+      ],
+      [
+        "Fitness",
+        "Goal reached",
+        "You hit your activity goal today.",
+        "2h ago"
+      ]
+    ]
+  },
+  {
+    "name": "sleep_week",
+    "kind": "stats",
+    "title": "Sleep",
+    "seconds": 6,
+    "tags": [
+      "sleep",
+      "rest",
+      "night",
+      "health",
+      "recovery",
+      "routine",
+      "hours"
+    ],
+    "value": "7.7",
+    "label": "hours last night",
+    "delta": "+38 min on average",
+    "tone": "good",
+    "bars": [
+      [
+        "Mon",
+        6.1
+      ],
+      [
+        "Tue",
+        6.8
+      ],
+      [
+        "Wed",
+        7.0
+      ],
+      [
+        "Thu",
+        6.5
+      ],
+      [
+        "Fri",
+        7.7
+      ]
+    ]
+  },
+  {
+    "name": "home_search",
+    "kind": "search",
+    "title": "Homes",
+    "seconds": 6,
+    "tags": [
+      "real",
+      "estate",
+      "house",
+      "home",
+      "property",
+      "listing",
+      "bedroom",
+      "garden",
+      "buy"
+    ],
+    "query": "3 bedroom house with garden",
+    "results": [
+      [
+        "Maple Street 12",
+        "3 bed - garden - $425,000"
+      ],
+      [
+        "Oak Lane 4",
+        "3 bed - garage - $398,000"
+      ],
+      [
+        "River View 9",
+        "4 bed - garden - $460,000"
+      ]
+    ]
+  },
+  {
+    "name": "viewings",
+    "kind": "table",
+    "title": "Viewings - Saturday",
+    "seconds": 6,
+    "tags": [
+      "viewings",
+      "viewing",
+      "real",
+      "estate",
+      "property",
+      "buyers",
+      "house",
+      "agent"
+    ],
+    "columns": [
+      "time",
+      "address",
+      "buyer"
+    ],
+    "rows": [
+      [
+        "10:00",
+        "Maple St 12",
+        "Jones"
+      ],
+      [
+        "11:00",
+        "Oak Ln 4",
+        "Patel"
+      ],
+      [
+        "13:30",
+        "River Vw 9",
+        "Garcia"
+      ],
+      [
+        "15:00",
+        "Maple St 12",
+        "Chen"
+      ]
+    ],
+    "badge": "4 booked",
+    "badge_tone": "good"
+  },
+  {
+    "name": "buyer_chat",
+    "kind": "chat",
+    "title": "Buyer - Maple St",
+    "seconds": 6,
+    "tags": [
+      "buyer",
+      "buyers",
+      "real",
+      "estate",
+      "house",
+      "viewing",
+      "agent",
+      "chat",
+      "listing"
+    ],
+    "messages": [
+      [
+        "them",
+        "Is the house still available?"
+      ],
+      [
+        "me",
+        "It is! Viewings on Saturday."
+      ],
+      [
+        "them",
+        "Can we come at 11?"
+      ],
+      [
+        "me",
+        "Booked. See you at 11."
+      ]
+    ]
+  },
+  {
+    "name": "listing_views",
+    "kind": "stats",
+    "title": "Listing - Maple St",
+    "seconds": 6,
+    "tags": [
+      "listing",
+      "views",
+      "real",
+      "estate",
+      "photos",
+      "property",
+      "interest",
+      "online"
+    ],
+    "value": "1,284",
+    "label": "views this week",
+    "delta": "+41% after new photos",
+    "tone": "good",
+    "bars": [
+      [
+        "Mon",
+        120
+      ],
+      [
+        "Tue",
+        150
+      ],
+      [
+        "Wed",
+        210
+      ],
+      [
+        "Thu",
+        340
+      ],
+      [
+        "Fri",
+        464
+      ]
+    ]
+  },
+  {
+    "name": "listing_prep",
+    "kind": "checklist",
+    "title": "Before we list",
+    "seconds": 6,
+    "tags": [
+      "real",
+      "estate",
+      "listing",
+      "house",
+      "selling",
+      "prepare",
+      "clean",
+      "photos",
+      "home"
+    ],
+    "items": [
+      [
+        "Deep clean every room",
+        true
+      ],
+      [
+        "Open the curtains",
+        true
+      ],
+      [
+        "Clear the kitchen counters",
+        true
+      ],
+      [
+        "Fix the dripping tap",
+        true
+      ],
+      [
+        "Book the photographer",
+        false
+      ]
+    ]
+  },
+  {
+    "name": "subscriptions",
+    "kind": "table",
+    "title": "Subscriptions",
+    "seconds": 7,
+    "tags": [
+      "subscriptions",
+      "subscription",
+      "monthly",
+      "payments",
+      "money",
+      "bank",
+      "cancel",
+      "services",
+      "forgot"
+    ],
+    "columns": [
+      "service",
+      "price",
+      "renews"
+    ],
+    "rows": [
+      [
+        "Streaming Plus",
+        "$15.99",
+        "03 Jun"
+      ],
+      [
+        "Music Pro",
+        "$10.99",
+        "07 Jun"
+      ],
+      [
+        "Cloud 2TB",
+        "$9.99",
+        "12 Jun"
+      ],
+      [
+        "Fitness app",
+        "$12.99",
+        "19 Jun"
+      ],
+      [
+        "News Digital",
+        "$8.00",
+        "24 Jun"
+      ]
+    ],
+    "badge": "$57.96 a month",
+    "badge_tone": "danger"
+  },
+  {
+    "name": "bank_alerts",
+    "kind": "notifications",
+    "title": "Lock screen",
+    "seconds": 6,
+    "tags": [
+      "bank",
+      "payment",
+      "money",
+      "subscriptions",
+      "spending",
+      "charge",
+      "account"
+    ],
+    "cards": [
+      [
+        "Bank",
+        "Payment taken",
+        "Cloud 2TB  -$9.99",
+        "now"
+      ],
+      [
+        "Bank",
+        "Payment taken",
+        "Streaming Plus  -$15.99",
+        "yesterday"
+      ],
+      [
+        "Bank",
+        "Payment taken",
+        "Fitness app  -$12.99",
+        "3 days ago"
+      ]
+    ]
+  },
+  {
+    "name": "budget_month",
+    "kind": "stats",
+    "title": "Budget - May",
+    "seconds": 6,
+    "tags": [
+      "budget",
+      "money",
+      "spending",
+      "finance",
+      "monthly",
+      "savings",
+      "plan"
+    ],
+    "value": "$1,240",
+    "label": "spent of $1,800",
+    "delta": "$560 left",
+    "tone": "good",
+    "bars": [
+      [
+        "Home",
+        520
+      ],
+      [
+        "Food",
+        310
+      ],
+      [
+        "Travel",
+        180
+      ],
+      [
+        "Fun",
+        140
+      ],
+      [
+        "Other",
+        90
+      ]
+    ]
+  },
+  {
+    "name": "money_reset",
+    "kind": "checklist",
+    "title": "Money reset",
+    "seconds": 6,
+    "tags": [
+      "savings",
+      "money",
+      "finance",
+      "budget",
+      "subscriptions",
+      "cancel",
+      "plan"
+    ],
+    "items": [
+      [
+        "List every subscription",
+        true
+      ],
+      [
+        "Cancel two I forgot",
+        true
+      ],
+      [
+        "Move $50 to savings",
+        true
+      ],
+      [
+        "Set a payday transfer",
+        false
+      ]
+    ]
+  },
+  {
+    "name": "invoices",
+    "kind": "table",
+    "title": "Invoices",
+    "seconds": 6,
+    "tags": [
+      "invoice",
+      "invoices",
+      "clients",
+      "freelance",
+      "payment",
+      "business",
+      "money",
+      "paid"
+    ],
+    "columns": [
+      "client",
+      "amount",
+      "status"
+    ],
+    "rows": [
+      [
+        "Studio North",
+        "$1,200",
+        "paid"
+      ],
+      [
+        "Bloom Cafe",
+        "$450",
+        "paid"
+      ],
+      [
+        "Oak Realty",
+        "$980",
+        "due Fri"
+      ],
+      [
+        "Peak Gym",
+        "$620",
+        "sent"
+      ]
+    ],
+    "badge": "$3,250 this month",
+    "badge_tone": "good"
+  },
+  {
+    "name": "flight_search",
+    "kind": "search",
+    "title": "Flights",
+    "seconds": 6,
+    "tags": [
+      "travel",
+      "flights",
+      "flight",
+      "trip",
+      "holiday",
+      "cheap",
+      "booking"
+    ],
+    "query": "cheap flights to lisbon in june",
+    "results": [
+      [
+        "Direct - 2h 45m",
+        "from $89 - Fri 14 Jun"
+      ],
+      [
+        "1 stop - 5h 10m",
+        "from $64 - Tue 18 Jun"
+      ],
+      [
+        "Direct - 2h 50m",
+        "from $112 - Sun 23 Jun"
+      ]
+    ]
+  },
+  {
+    "name": "packing_list",
+    "kind": "checklist",
+    "title": "Packing - 7 days",
+    "seconds": 6,
+    "tags": [
+      "packing",
+      "travel",
+      "bag",
+      "trip",
+      "holiday",
+      "suitcase",
+      "light"
+    ],
+    "items": [
+      [
+        "3 tops, 2 bottoms",
+        true
+      ],
+      [
+        "1 warm layer",
+        true
+      ],
+      [
+        "Chargers and adapter",
+        true
+      ],
+      [
+        "Passport",
+        true
+      ],
+      [
+        "Heavy shoes - wear them",
+        false
+      ]
+    ]
+  },
+  {
+    "name": "travel_alerts",
+    "kind": "notifications",
+    "title": "Lock screen",
+    "seconds": 6,
+    "tags": [
+      "travel",
+      "airport",
+      "flight",
+      "boarding",
+      "gate",
+      "trip"
+    ],
+    "cards": [
+      [
+        "Airline",
+        "Gate change",
+        "Your flight now departs from gate B14.",
+        "now"
+      ],
+      [
+        "Airline",
+        "Boarding soon",
+        "Boarding starts in 25 minutes.",
+        "10m ago"
+      ]
+    ]
+  },
+  {
+    "name": "hotel_chat",
+    "kind": "chat",
+    "title": "Hotel Mar Azul",
+    "seconds": 6,
+    "tags": [
+      "hotel",
+      "travel",
+      "check",
+      "trip",
+      "holiday",
+      "stay",
+      "chat",
+      "message"
+    ],
+    "messages": [
+      [
+        "me",
+        "Hi! Can we check in early?"
+      ],
+      [
+        "them",
+        "Your room is ready at 12:00."
+      ],
+      [
+        "me",
+        "Amazing, thank you!"
+      ],
+      [
+        "them",
+        "Welcome drink is on us."
+      ]
+    ]
+  },
+  {
+    "name": "itinerary",
+    "kind": "table",
+    "title": "Lisbon - 3 days",
+    "seconds": 6,
+    "tags": [
+      "itinerary",
+      "travel",
+      "plan",
+      "trip",
+      "city",
+      "holiday",
+      "days"
+    ],
+    "columns": [
+      "day",
+      "morning",
+      "evening"
+    ],
+    "rows": [
+      [
+        "Fri",
+        "old town walk",
+        "sunset view"
+      ],
+      [
+        "Sat",
+        "tram ride",
+        "live music"
+      ],
+      [
+        "Sun",
+        "beach day",
+        "rooftop dinner"
+      ]
+    ],
+    "badge": "planned",
+    "badge_tone": "good"
+  },
+  {
+    "name": "study_plan",
+    "kind": "checklist",
+    "title": "Study plan",
+    "seconds": 6,
+    "tags": [
+      "study",
+      "learning",
+      "learn",
+      "school",
+      "exam",
+      "students",
+      "education",
+      "notes"
+    ],
+    "items": [
+      [
+        "20 minutes on chapter 3",
+        true
+      ],
+      [
+        "Explain it out loud",
+        true
+      ],
+      [
+        "Note where I got stuck",
+        true
+      ],
+      [
+        "Review it tomorrow",
+        false
+      ]
+    ]
+  },
+  {
+    "name": "day_calendar",
+    "kind": "table",
+    "title": "Tuesday",
+    "seconds": 6,
+    "tags": [
+      "calendar",
+      "schedule",
+      "day",
+      "plan",
+      "productivity",
+      "time",
+      "tasks",
+      "work"
+    ],
+    "columns": [
+      "time",
+      "task"
+    ],
+    "rows": [
+      [
+        "09:00",
+        "deep work"
+      ],
+      [
+        "11:00",
+        "client call"
+      ],
+      [
+        "13:00",
+        "lunch, no phone"
+      ],
+      [
+        "14:00",
+        "emails, 30 min"
+      ],
+      [
+        "16:00",
+        "plan tomorrow"
+      ]
+    ],
+    "badge": "3 focus blocks",
+    "badge_tone": "info"
+  },
+  {
+    "name": "focus_time",
+    "kind": "stats",
+    "title": "Focus",
+    "seconds": 6,
+    "tags": [
+      "focus",
+      "productivity",
+      "work",
+      "time",
+      "deep",
+      "hours",
+      "concentrate"
+    ],
+    "value": "3.3",
+    "label": "hours of deep work today",
+    "delta": "+50 min on Monday",
+    "tone": "good",
+    "bars": [
+      [
+        "Mon",
+        2.5
+      ],
+      [
+        "Tue",
+        3.3
+      ],
+      [
+        "Wed",
+        1.8
+      ],
+      [
+        "Thu",
+        2.9
+      ],
+      [
+        "Fri",
+        3.1
+      ]
+    ]
+  },
+  {
+    "name": "inbox_alerts",
+    "kind": "notifications",
+    "title": "Lock screen",
+    "seconds": 6,
+    "tags": [
+      "email",
+      "inbox",
+      "mail",
+      "work",
+      "messages",
+      "clients",
+      "invoice"
+    ],
+    "cards": [
+      [
+        "Mail",
+        "Invoice paid",
+        "Studio North paid invoice #108.",
+        "now"
+      ],
+      [
+        "Mail",
+        "Meeting moved",
+        "Project call moved to 3pm.",
+        "12m ago"
+      ],
+      [
+        "Mail",
+        "New inquiry",
+        "“Are you free for a shoot next week?”",
+        "1h ago"
+      ]
+    ]
+  },
+  {
+    "name": "team_chat",
+    "kind": "chat",
+    "title": "Project team",
+    "seconds": 6,
+    "tags": [
+      "team",
+      "work",
+      "project",
+      "chat",
+      "message",
+      "office",
+      "colleagues",
+      "update"
+    ],
+    "messages": [
+      [
+        "them",
+        "Draft is ready for review"
+      ],
+      [
+        "me",
+        "Looks great, two small notes"
+      ],
+      [
+        "them",
+        "Fixed both!"
+      ],
+      [
+        "me",
+        "Ship it today"
+      ]
+    ]
+  },
+  {
+    "name": "meeting_notes",
+    "kind": "editor",
+    "title": "notes.txt",
+    "seconds": 6,
+    "tags": [
+      "notes",
+      "meeting",
+      "plan",
+      "work",
+      "office",
+      "team",
+      "launch",
+      "budget"
+    ],
+    "lines": [
+      [
+        "Monday meeting",
+        "text"
+      ],
+      [
+        "",
+        "text"
+      ],
+      [
+        "- launch date: 14 June",
+        "text"
+      ],
+      [
+        "- budget approved",
+        "good"
+      ],
+      [
+        "- 2 hires this quarter",
+        "text"
+      ],
+      [
+        "- next check-in: Thursday",
+        "dim"
+      ]
+    ],
+    "note": "the whole plan, one page"
+  },
+  {
+    "name": "learning_search",
+    "kind": "search",
+    "title": "Search",
+    "seconds": 6,
+    "tags": [
+      "learning",
+      "study",
+      "search",
+      "how",
+      "faster",
+      "education",
+      "tips"
+    ],
+    "query": "how to learn faster",
+    "results": [
+      [
+        "The 20 minute rule",
+        "Short sessions, then explain it out loud"
+      ],
+      [
+        "Spaced repetition",
+        "Review just before you forget"
+      ],
+      [
+        "Active recall",
+        "Test yourself instead of rereading"
+      ]
+    ]
+  },
+  {
+    "name": "post_insights",
+    "kind": "stats",
+    "title": "Post insights",
+    "seconds": 6,
+    "tags": [
+      "views",
+      "post",
+      "social",
+      "media",
+      "reels",
+      "tiktok",
+      "insights",
+      "followers",
+      "content"
+    ],
+    "value": "48,210",
+    "label": "views",
+    "delta": "+312 new followers",
+    "tone": "good",
+    "bars": [
+      [
+        "1h",
+        2100
+      ],
+      [
+        "6h",
+        9800
+      ],
+      [
+        "12h",
+        21400
+      ],
+      [
+        "24h",
+        38600
+      ],
+      [
+        "48h",
+        48210
+      ]
+    ]
+  },
+  {
+    "name": "social_alerts",
+    "kind": "notifications",
+    "title": "Lock screen",
+    "seconds": 6,
+    "tags": [
+      "social",
+      "media",
+      "followers",
+      "comments",
+      "post",
+      "engagement",
+      "creator"
+    ],
+    "cards": [
+      [
+        "Social",
+        "New followers",
+        "42 people followed you today.",
+        "now"
+      ],
+      [
+        "Social",
+        "New comment",
+        "“Saving this for later!”",
+        "2m ago"
+      ],
+      [
+        "Social",
+        "Your post is doing well",
+        "It is getting more views than usual.",
+        "1h ago"
+      ]
+    ]
+  },
+  {
+    "name": "content_calendar",
+    "kind": "table",
+    "title": "Content - this week",
+    "seconds": 6,
+    "tags": [
+      "content",
+      "calendar",
+      "posts",
+      "schedule",
+      "social",
+      "media",
+      "creator",
+      "plan",
+      "week"
+    ],
+    "columns": [
+      "day",
+      "post",
+      "status"
+    ],
+    "rows": [
+      [
+        "Mon",
+        "3 packing tips",
+        "posted"
+      ],
+      [
+        "Tue",
+        "before and after",
+        "posted"
+      ],
+      [
+        "Wed",
+        "questions",
+        "editing"
+      ],
+      [
+        "Thu",
+        "behind the scenes",
+        "script"
+      ],
+      [
+        "Fri",
+        "customer story",
+        "idea"
+      ]
+    ],
+    "badge": "5 planned",
+    "badge_tone": "info"
+  },
+  {
+    "name": "script_draft",
+    "kind": "editor",
+    "title": "script.txt",
+    "seconds": 6,
+    "tags": [
+      "script",
+      "write",
+      "words",
+      "text",
+      "hook",
+      "video",
+      "content",
+      "creator"
+    ],
+    "lines": [
+      [
+        "Three things buyers",
+        "text"
+      ],
+      [
+        "notice in the first",
+        "text"
+      ],
+      [
+        "ten seconds.",
+        "text"
+      ],
+      [
+        "",
+        "text"
+      ],
+      [
+        "# the hook is the first line",
+        "comment"
+      ]
+    ],
+    "note": "one idea per video"
+  },
+  {
+    "name": "brand_chat",
+    "kind": "chat",
+    "title": "Brand partnerships",
+    "seconds": 6,
+    "tags": [
+      "brand",
+      "collab",
+      "deal",
+      "creator",
+      "sponsorship",
+      "message",
+      "partnership"
+    ],
+    "messages": [
+      [
+        "them",
+        "Hi! Loved your latest video"
+      ],
+      [
+        "them",
+        "Open to a paid collab in June?"
+      ],
+      [
+        "me",
+        "Yes! Send over the brief"
+      ],
+      [
+        "them",
+        "Sending it now"
+      ]
+    ]
+  },
+  {
+    "name": "hashtag_search",
+    "kind": "search",
+    "title": "Explore",
+    "seconds": 6,
+    "tags": [
+      "hashtags",
+      "explore",
+      "search",
+      "social",
+      "media",
+      "trends",
+      "morning",
+      "routine"
+    ],
+    "query": "morning routine",
+    "results": [
+      [
+        "#morningroutine",
+        "Top posts - this week"
+      ],
+      [
+        "#productivemorning",
+        "Top posts - this week"
+      ],
+      [
+        "#5amclub",
+        "Top posts - this week"
+      ]
+    ]
+  },
+  {
+    "name": "before_posting",
+    "kind": "checklist",
+    "title": "Before posting",
+    "seconds": 6,
+    "tags": [
+      "posting",
+      "checklist",
+      "social",
+      "media",
+      "content",
+      "video",
+      "upload",
+      "creator"
+    ],
+    "items": [
+      [
+        "Hook in the first second",
+        true
+      ],
+      [
+        "Captions readable on a phone",
+        true
+      ],
+      [
+        "Cover image chosen",
+        true
+      ],
+      [
+        "A question in the caption",
+        true
+      ],
+      [
+        "Reply to the first comments",
+        false
+      ]
+    ]
+  },
+  {
+    "name": "salon_day",
+    "kind": "table",
+    "title": "Salon - Thursday",
+    "seconds": 6,
+    "tags": [
+      "salon",
+      "appointments",
+      "beauty",
+      "hair",
+      "booking",
+      "clients",
+      "schedule"
+    ],
+    "columns": [
+      "time",
+      "client",
+      "service"
+    ],
+    "rows": [
+      [
+        "09:30",
+        "Maria",
+        "cut + colour"
+      ],
+      [
+        "11:00",
+        "Jess",
+        "balayage"
+      ],
+      [
+        "13:30",
+        "Tom",
+        "beard trim"
+      ],
+      [
+        "15:00",
+        "Aisha",
+        "blow dry"
+      ]
+    ],
+    "badge": "fully booked",
+    "badge_tone": "good"
+  },
+  {
+    "name": "salon_chat",
+    "kind": "chat",
+    "title": "Glow Studio",
+    "seconds": 6,
+    "tags": [
+      "salon",
+      "booking",
+      "beauty",
+      "hair",
+      "appointment",
+      "chat",
+      "message"
+    ],
+    "messages": [
+      [
+        "me",
+        "Hi, any slot for a trim this week?"
+      ],
+      [
+        "them",
+        "Thursday at 16:30?"
+      ],
+      [
+        "me",
+        "Perfect!"
+      ],
+      [
+        "them",
+        "Booked. See you then"
+      ]
+    ]
+  },
+  {
+    "name": "booking_alerts",
+    "kind": "notifications",
+    "title": "Lock screen",
+    "seconds": 6,
+    "tags": [
+      "booking",
+      "appointment",
+      "clients",
+      "salon",
+      "reminder",
+      "business",
+      "schedule"
+    ],
+    "cards": [
+      [
+        "Bookings",
+        "New booking",
+        "Maria - cut and colour, Thu 09:30",
+        "now"
+      ],
+      [
+        "Bookings",
+        "Reminder sent",
+        "Jess has been reminded about tomorrow.",
+        "1h ago"
+      ]
+    ]
+  },
+  {
+    "name": "price_list",
+    "kind": "table",
+    "title": "Services",
+    "seconds": 6,
+    "tags": [
+      "services",
+      "prices",
+      "price",
+      "menu",
+      "salon",
+      "beauty",
+      "business"
+    ],
+    "columns": [
+      "service",
+      "time",
+      "price"
+    ],
+    "rows": [
+      [
+        "Haircut",
+        "45 min",
+        "$40"
+      ],
+      [
+        "Colour",
+        "90 min",
+        "$95"
+      ],
+      [
+        "Blow dry",
+        "30 min",
+        "$30"
+      ],
+      [
+        "Treatment",
+        "20 min",
+        "$25"
+      ]
+    ],
+    "badge": "book online",
+    "badge_tone": "info"
+  },
+  {
+    "name": "skincare_steps",
+    "kind": "checklist",
+    "title": "Evening skincare",
+    "seconds": 6,
+    "tags": [
+      "skincare",
+      "skin",
+      "routine",
+      "beauty",
+      "serum",
+      "cream",
+      "order",
+      "evening"
+    ],
+    "items": [
+      [
+        "Cleanser",
+        true
+      ],
+      [
+        "Toner",
+        true
+      ],
+      [
+        "Serum",
+        true
+      ],
+      [
+        "Moisturiser",
+        true
+      ],
+      [
+        "Lights out",
+        false
+      ]
+    ]
+  },
+  {
+    "name": "clinic_reminders",
+    "kind": "notifications",
+    "title": "Lock screen",
+    "seconds": 6,
+    "tags": [
+      "appointment",
+      "dentist",
+      "clinic",
+      "reminder",
+      "doctor",
+      "health",
+      "booking"
+    ],
+    "cards": [
+      [
+        "Clinic",
+        "Appointment tomorrow",
+        "Check-up with Dr. Lee at 10:30.",
+        "now"
+      ],
+      [
+        "Clinic",
+        "Please confirm",
+        "Reply YES to keep your slot.",
+        "1m ago"
+      ]
+    ]
+  },
+  {
+    "name": "clinic_day",
+    "kind": "table",
+    "title": "Clinic - Wednesday",
+    "seconds": 6,
+    "tags": [
+      "clinic",
+      "dentist",
+      "appointments",
+      "patients",
+      "health",
+      "schedule"
+    ],
+    "columns": [
+      "time",
+      "patient",
+      "type"
+    ],
+    "rows": [
+      [
+        "09:00",
+        "R. Silva",
+        "check-up"
+      ],
+      [
+        "09:45",
+        "K. Olsen",
+        "cleaning"
+      ],
+      [
+        "11:00",
+        "M. Diaz",
+        "filling"
+      ],
+      [
+        "14:30",
+        "J. Kim",
+        "consult"
+      ]
+    ],
+    "badge": "1 slot left",
+    "badge_tone": "info"
+  },
+  {
+    "name": "cleaning_list",
+    "kind": "checklist",
+    "title": "Kitchen deep clean",
+    "seconds": 6,
+    "tags": [
+      "cleaning",
+      "clean",
+      "kitchen",
+      "home",
+      "house",
+      "service",
+      "chores",
+      "oven"
+    ],
+    "items": [
+      [
+        "Oven - baking soda paste",
+        true
+      ],
+      [
+        "Fridge shelves",
+        true
+      ],
+      [
+        "Cupboard fronts",
+        true
+      ],
+      [
+        "Floor and skirting",
+        true
+      ],
+      [
+        "Bins out",
+        false
+      ]
+    ]
+  },
+  {
+    "name": "job_requests",
+    "kind": "notifications",
+    "title": "Lock screen",
+    "seconds": 6,
+    "tags": [
+      "jobs",
+      "requests",
+      "quote",
+      "service",
+      "business",
+      "cleaning",
+      "booking"
+    ],
+    "cards": [
+      [
+        "Jobs",
+        "New request",
+        "Deep clean, 2 bed flat, Saturday",
+        "now"
+      ],
+      [
+        "Jobs",
+        "Quote accepted",
+        "Oak Lane - end of tenancy clean",
+        "25m ago"
+      ]
+    ]
+  },
+  {
+    "name": "quote_chat",
+    "kind": "chat",
+    "title": "New customer",
+    "seconds": 6,
+    "tags": [
+      "quote",
+      "price",
+      "customer",
+      "service",
+      "booking",
+      "car",
+      "detailing",
+      "chat"
+    ],
+    "messages": [
+      [
+        "them",
+        "How much for a full car detail?"
+      ],
+      [
+        "me",
+        "From $120, about 3 hours"
+      ],
+      [
+        "them",
+        "Can you do Saturday?"
+      ],
+      [
+        "me",
+        "10am works - booked!"
+      ]
+    ]
+  },
+  {
+    "name": "jobs_month",
+    "kind": "stats",
+    "title": "This month",
+    "seconds": 6,
+    "tags": [
+      "jobs",
+      "completed",
+      "business",
+      "month",
+      "growth",
+      "service",
+      "work"
+    ],
+    "value": "38",
+    "label": "jobs completed",
+    "delta": "+9 on last month",
+    "tone": "good",
+    "bars": [
+      [
+        "Week 1",
+        7
+      ],
+      [
+        "Week 2",
+        9
+      ],
+      [
+        "Week 3",
+        10
+      ],
+      [
+        "Week 4",
+        12
+      ]
+    ]
+  },
+  {
+    "name": "groomer_chat",
+    "kind": "chat",
+    "title": "Paws & Co",
+    "seconds": 6,
+    "tags": [
+      "pets",
+      "pet",
+      "dog",
+      "grooming",
+      "groomer",
+      "chat",
+      "message",
+      "animal"
+    ],
+    "messages": [
+      [
+        "them",
+        "Bella is all done!"
+      ],
+      [
+        "them",
+        "She was so good today"
+      ],
+      [
+        "me",
+        "Aww thank you!"
+      ],
+      [
+        "me",
+        "Picking her up at 4"
+      ]
+    ]
+  },
+  {
+    "name": "new_puppy",
+    "kind": "checklist",
+    "title": "New puppy",
+    "seconds": 6,
+    "tags": [
+      "puppy",
+      "dog",
+      "pets",
+      "pet",
+      "animal",
+      "care",
+      "vet"
+    ],
+    "items": [
+      [
+        "Bed and blanket",
+        true
+      ],
+      [
+        "Food and bowls",
+        true
+      ],
+      [
+        "First vet visit",
+        true
+      ],
+      [
+        "Short daily walks",
+        true
+      ],
+      [
+        "Nail trim practice",
+        false
+      ]
+    ]
+  },
+  {
+    "name": "photo_tips_search",
+    "kind": "search",
+    "title": "Search",
+    "seconds": 6,
+    "tags": [
+      "photography",
+      "photo",
+      "photos",
+      "tips",
+      "golden",
+      "camera",
+      "light",
+      "search"
+    ],
+    "query": "golden hour photo tips",
+    "results": [
+      [
+        "Shoot 1 hour before sunset",
+        "Soft, warm light from the side"
+      ],
+      [
+        "Turn your subject to the light",
+        "No harsh shadows on the face"
+      ],
+      [
+        "Lower the exposure",
+        "Keep the detail in the sky"
+      ]
+    ]
+  },
+  {
+    "name": "cafe_chat",
+    "kind": "chat",
+    "title": "Corner Cafe",
+    "seconds": 5,
+    "tags": [
+      "coffee",
+      "cafe",
+      "order",
+      "latte",
+      "drink",
+      "chat",
+      "message"
+    ],
+    "messages": [
+      [
+        "them",
+        "Your oat latte is ready!"
+      ],
+      [
+        "me",
+        "On my way, 2 minutes"
+      ],
+      [
+        "them",
+        "Keeping it warm for you"
+      ]
+    ]
+  },
+  {
+    "name": "cafe_day",
+    "kind": "stats",
+    "title": "Corner Cafe",
+    "seconds": 6,
+    "tags": [
+      "coffee",
+      "cafe",
+      "sales",
+      "busy",
+      "today",
+      "drinks",
+      "barista"
+    ],
+    "value": "212",
+    "label": "coffees today",
+    "delta": "busiest Friday yet",
+    "tone": "good",
+    "bars": [
+      [
+        "7am",
+        18
+      ],
+      [
+        "9am",
+        64
+      ],
+      [
+        "11am",
+        41
+      ],
+      [
+        "1pm",
+        52
+      ],
+      [
+        "3pm",
+        37
+      ]
+    ]
+  },
+  {
+    "name": "weekend_search",
+    "kind": "search",
+    "title": "Search",
+    "seconds": 6,
+    "tags": [
+      "weekend",
+      "events",
+      "local",
+      "things",
+      "city",
+      "search",
+      "plans"
+    ],
+    "query": "things to do this weekend",
+    "results": [
+      [
+        "Farmers market",
+        "Saturday 8am - 1pm, city square"
+      ],
+      [
+        "Open air cinema",
+        "Saturday 9pm, riverside park"
+      ],
+      [
+        "Coastal walk",
+        "Sunday, 6 km, easy"
+      ]
+    ]
+  },
+  {
+    "name": "morning_routine",
+    "kind": "checklist",
+    "title": "Morning",
+    "seconds": 6,
+    "tags": [
+      "morning",
+      "routine",
+      "habits",
+      "productivity",
+      "day",
+      "start"
+    ],
+    "items": [
+      [
+        "Open the curtains",
+        true
+      ],
+      [
+        "Glass of water",
+        true
+      ],
+      [
+        "Write today's one job",
+        true
+      ],
+      [
+        "Phone after 9am",
+        false
+      ]
+    ]
+  },
+  {
+    "name": "website_visitors",
+    "kind": "stats",
+    "title": "Website",
+    "seconds": 6,
+    "tags": [
+      "website",
+      "visitors",
+      "traffic",
+      "analytics",
+      "online",
+      "business",
+      "growth"
+    ],
+    "value": "2,870",
+    "label": "visitors this week",
+    "delta": "+34% from social",
+    "tone": "good",
+    "bars": [
+      [
+        "Mon",
+        310
+      ],
+      [
+        "Tue",
+        390
+      ],
+      [
+        "Wed",
+        420
+      ],
+      [
+        "Thu",
+        760
+      ],
+      [
+        "Fri",
+        990
+      ]
+    ]
+  },
+  {
+    "name": "site_build",
+    "kind": "terminal",
+    "title": "terminal",
+    "seconds": 6,
+    "tags": [
+      "build",
+      "code",
+      "website",
+      "app",
+      "developer",
+      "deploy",
+      "software",
+      "launch"
+    ],
+    "command": "npm run build",
+    "output": [
+      [
+        "",
+        "text"
+      ],
+      [
+        "compiled successfully",
+        "good"
+      ],
+      [
+        "pages: 12",
+        "text"
+      ],
+      [
+        "size: 184 kB",
+        "text"
+      ],
+      [
+        "",
+        "text"
+      ],
+      [
+        "ready in 4.2s",
+        "good"
+      ]
+    ]
+  },
+  {
+    "name": "component_code",
+    "kind": "editor",
+    "title": "Button.jsx",
+    "seconds": 6,
+    "tags": [
+      "code",
+      "developer",
+      "app",
+      "website",
+      "software",
+      "component",
+      "programming"
+    ],
+    "lines": [
+      [
+        "export function Button({ label }) {",
+        "code"
+      ],
+      [
+        "  return (",
+        "code"
+      ],
+      [
+        "    <button className=\"primary\">",
+        "code"
+      ],
+      [
+        "      {label}",
+        "code"
+      ],
+      [
+        "    </button>",
+        "code"
+      ],
+      [
+        "  )",
+        "code"
+      ],
+      [
+        "}",
+        "code"
+      ]
+    ],
+    "note": "one component, every page"
+  },
+  {
+    "name": "signup_page",
+    "kind": "browser",
+    "title": "Sign up",
+    "seconds": 6,
+    "tags": [
+      "signup",
+      "website",
+      "account",
+      "app",
+      "online",
+      "welcome",
+      "onboarding"
+    ],
+    "url_before": "yoursite.com/signup",
+    "url_after": "yoursite.com/welcome",
+    "body_before": [
+      "Create your account",
+      "email",
+      "password"
+    ],
+    "body_after": [
+      "Welcome aboard!",
+      "Your account is ready",
+      "Start your first project"
+    ],
+    "tone": "good"
+  },
+  {
+    "name": "app_alerts",
+    "kind": "notifications",
+    "title": "Lock screen",
+    "seconds": 6,
+    "tags": [
+      "app",
+      "notification",
+      "export",
+      "ready",
+      "backup",
+      "phone",
+      "update"
+    ],
+    "cards": [
+      [
+        "App",
+        "Export ready",
+        "Your video finished rendering.",
+        "now"
+      ],
+      [
+        "App",
+        "Backup complete",
+        "All your files are safe in the cloud.",
+        "20m ago"
+      ]
+    ]
+  },
+  {
+    "name": "dashboard",
+    "kind": "table",
+    "title": "Dashboard",
+    "seconds": 6,
+    "tags": [
+      "dashboard",
+      "metrics",
+      "analytics",
+      "business",
+      "numbers",
+      "growth",
+      "today"
+    ],
+    "columns": [
+      "metric",
+      "today",
+      "change"
+    ],
+    "rows": [
+      [
+        "visitors",
+        "412",
+        "+12%"
+      ],
+      [
+        "sign-ups",
+        "37",
+        "+8%"
+      ],
+      [
+        "sales",
+        "19",
+        "+21%"
+      ],
+      [
+        "refunds",
+        "1",
+        "-50%"
+      ]
+    ],
+    "badge": "good day",
+    "badge_tone": "good"
+  }
+]

@@ -1,0 +1,123 @@
+SHORTSFACTORY
+=============
+A script goes in. A finished vertical edit comes out of DaVinci Resolve.
+
+
+WHAT IT DOES, IN FIVE LINES
+---------------------------
+
+You write the text. You press two buttons. In Resolve there is a new project
+with b-roll cut to the rhythm of the voice, word-by-word captions, a hook
+card, a colour grade, music under the voice and effects on the cuts. You open
+it and render.
+
+It is not a template. Every clip is edited differently, because the edit is
+built from what the voice actually says.
+
+
+WHAT YOU NEED
+-------------
+
+  Windows 10 or 11
+  DaVinci Resolve 19+           either edition; see the two routes below
+  Python                        button 0 installs the right one for you
+  ffmpeg                        button 0 installs this too
+
+
+THE TWO ROUTES
+--------------
+
+Which one you get depends on which Resolve you have, and the difference is
+worth understanding before you start.
+
+  RESOLVE STUDIO -> button 5, and the factory builds everything
+
+    The whole edit appears in Resolve on its own: b-roll cut to the voice,
+    captions, the hook card, the grade, the tint, audio on separate tracks,
+    a render job queued. Thirty seconds, no clicking.
+
+  FREE RESOLVE -> button 21, and you import one file
+
+    The factory writes the edit to disk instead. You import it with
+    File > Import > Timeline. You get the cut and the sound - the part that
+    takes an hour by hand. You add the grade and the hook card yourself,
+    which is a few minutes.
+
+WHY THE DIFFERENCE. From Resolve 19.1 onwards Blackmagic restricted external
+scripting to Studio. Button 5 drives Resolve from another process, so it
+cannot work on the free edition. Importing a timeline file does not touch
+scripting at all, which is why button 21 works everywhere.
+
+Nothing is locked on our side. It is a gate inside Resolve.
+
+Nothing else is required. Details, and why the Python version is not a
+fixed number, are in Guide\1 - INSTALL.md
+
+
+FIRST STEPS, IN ORDER
+---------------------
+
+  1. Press   0 - SETUP.bat                 installs Python, ffmpeg and the
+                                           packages. Ten minutes, once.
+  2. Install DaVinci Resolve               from blackmagicdesign.com, if you
+                                           do not have it. SETUP does not do
+                                           this one - it is a big download
+                                           and you choose where it goes.
+  3. Read    Guide\0 - FREE OR STUDIO      TWO PAGES. Which route is yours,
+                                           and exactly what to press.
+  4. Press   6 - Doctor.bat                with Resolve OPEN
+  5. BUILD A DEMO                          press 5 (Studio) or 21 (free)
+                                           and type 1. Two demo projects
+                                           ship ready to build - nothing
+                                           to set up, no keys needed.
+  6. Read    Guide\2 - YOUR FIRST CLIP.md  your own clip, in fifteen minutes
+
+Step 3 is the one people skip and then get stuck on. It takes two minutes.
+Step 5 takes twenty-five seconds and tells you the whole thing works.
+Guide\1 - INSTALL.md has the same thing in detail, and covers doing it all by
+hand if SETUP cannot run on your machine.
+
+
+WHAT IS IN THE FOLDER
+---------------------
+
+  01_demo_malls\             a finished demo project - build it
+  02_demo_subscriptions\     a second one, different script
+  0..22 .bat                 the buttons. This is the interface; no code
+  _scripts\                  the engine. Python, commented, yours to read
+  _library\                  settings, vocabulary, the screen scenes
+  Clips\screen_recordings\   73 screen b-roll clips, for any niche
+  Scripts\                   18 ready-written scripts to try
+  Prompts\                   what you write the scripts with
+  Guide\                     the manual
+
+
+THE EXTRAS
+----------
+
+   9   b-roll on YOUR words - type "mall", get malls (1 to 5 words)
+  19   choose an ElevenLabs voice - browse, hear, pick
+  20   turn stills into moving b-roll - six moves, eased
+  22   clear the downloaded clips, to start a new subject
+
+They are optional. The factory works without any of them.
+
+
+IF SOMETHING DOES NOT WORK
+--------------------------
+
+  6 - Doctor.bat            the first thing to press, always
+  Guide\4 - WHEN IT BREAKS.md
+
+Nine out of ten early problems are one of three things: Resolve not open at
+build time, the wrong Python, or ffmpeg not found. The Doctor names all three.
+
+
+LICENSE
+-------
+
+Free and open source, MIT. Use it, change it, sell what you make with it, pass
+it on to anyone. Full text: LICENSE
+
+If it saved you a day of editing, you can buy me a coffee:
+https://ko-fi.com/danigraphix

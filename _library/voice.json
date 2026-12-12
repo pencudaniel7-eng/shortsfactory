@@ -1,0 +1,18 @@
+{
+  "_help": "voice_name is looked up in your own account. On a free account only the premade voices work; professional/library voices need a subscription.",
+  "voice_name": "Daniel - Steady Broadcaster",
+  "voice_id": "onwK4e9ZLuTAKqWW03F9",
+  "model_id": "eleven_multilingual_v2",
+  "stability": 0.5,
+  "similarity_boost": 0.75,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.2,
+  "_alternative_premade": {
+    "Adam - Dominant, Firm": "pNInz6obpgDQGcFmaJgB",
+    "Brian - Deep, Resonant": "nPczCjzI2devNBz1zQrb",
+    "Liam - Social Media Creator": "TX3LPaxmHKxFdv7VOQHJ",
+    "Eric - Smooth, Trustworthy": "cjVigY5qzO86Huf0OWal",
+    "Bill - Wise, Mature": "pqHfZKP75CvOlQylNhV4"
+  }
+}

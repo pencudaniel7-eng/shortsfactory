@@ -1,0 +1,71 @@
+THE FORMAT BUTTON 10 IMPORTS
+============================
+
+Button 10 reads a .txt, .md or .pdf and makes one project out of every script
+it finds. The format is simple and has no options - four lines per script.
+
+
+WHAT IT LOOKS LIKE
+------------------
+
+Script 1 - The title of the script
+Hook (on-screen text): What appears written on screen
+Voiceover: What gets said. Forty to fifty-five words.
+Caption: One sentence for the post description.
+
+Script 2 - Another title
+Hook (on-screen text): ...
+Voiceover: ...
+Caption: ...
+
+
+THE RULES
+---------
+
+  * "Script N - " starts each one. A plain hyphen or an em dash, both work.
+    The numbers do not have to be in order.
+  * The three labels are written exactly like that, with a colon after.
+  * Voiceover is the only required one. Without it, the script is skipped.
+  * Everything can sit on one line or several - the text is joined up.
+  * The title becomes the folder name, stripped of punctuation.
+  * A script whose title already exists is skipped, not duplicated. So you
+    can run the same file ten times without breaking anything.
+
+
+WHAT HAPPENS AFTER THE IMPORT
+-----------------------------
+
+For each script you get a folder containing:
+
+  00_script.txt          hook, voiceover, caption, and what to do next
+  01_voice\text.txt      exactly the words to be spoken - this is what the
+                         voice generation reads
+  02_video\  03_sfx\  04_srt\  05_images\  _out\
+
+The next step is the voice: button 14 (free, no account) or button 11 (ElevenLabs).
+
+
+WHERE THE SCRIPTS COME FROM
+---------------------------
+
+Scripts\18 READY SCRIPTS.txt has eighteen ready-written scripts for
+different kinds of business, already in this format. Import that file
+to try the whole workflow before writing your own.
+
+Prompts\PROMPT MASTER.md produces exactly this format out of any language
+model. Copy the answer into a .txt and drag it onto button 10.
+
+
+IF THE IMPORT FINDS NOTHING
+---------------------------
+
+It is almost always one of two things:
+
+  * "Script N - " is missing at the start
+  * the label is written differently: "Voice over:", "VO:", "Voiceover -"
+    It has to be exactly "Voiceover:"
+
+From a PDF, text extraction scatters words across lines. The script flattens
+the text before searching, so it usually works - but a scanned PDF is an
+image, and there is nothing to read. Copy the text into a .txt and import that
+instead.

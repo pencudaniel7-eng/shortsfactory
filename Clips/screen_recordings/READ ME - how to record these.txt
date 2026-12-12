@@ -1,0 +1,57 @@
+SCREEN RECORDINGS
+=================
+
+Put here the clips where you actually show what you are talking about: your
+booking page, your online shop, your app, the spreadsheet with this month's
+numbers. The script mixes them into the edit by itself, on any project.
+
+Stock footage says "a video about this kind of thing".
+A recording of YOUR screen says "look at this".
+
+The folder also holds the screen b-roll the factory draws for you - chats,
+checklists, stats, notifications, search results. Redraw or edit those with
+the "Draw screen recordings" button.
+
+
+HOW TO RECORD WITH OBS
+----------------------
+
+1. Settings > Video:
+     Base and Output Resolution: 1080x1920
+   That comes out vertical straight away and nothing gets cropped in the edit.
+
+2. Sources > Display Capture or Window Capture.
+   Ctrl+drag the corners so you frame only the part that matters: the order
+   list, the calendar, the chart. Not the whole screen - on a phone that reads
+   as nothing.
+
+3. Settings > Output: mp4, 30 or 60 fps.
+
+4. Record 10-20 seconds per action. Short and clean, no hesitating.
+   Five ten-second clips beat one clip of a minute.
+
+5. Save the files here, with names that say what is in them:
+     booking-page-new-slot.mp4
+     shop-orders-coming-in.mp4
+     monthly-budget-sheet.mp4
+
+
+IF YOU RECORD HORIZONTALLY
+
+That works too. The script does NOT crop screen recordings to fill the frame,
+precisely so it does not cut off what you are showing - they stay as a band
+across the middle. If you want them to fill the whole frame, put this in
+project.json:
+
+  "edit": { "screen_fill": true }
+
+
+HOW OFTEN THEY SHOW UP
+
+By default 60% of the shots are screen recordings when there are any here, the
+rest is stock. Change it in project.json:
+
+  "edit": { "screen_ratio": 0.6 }
+
+  0   = never, stock only
+  1.0 = recordings only, no stock

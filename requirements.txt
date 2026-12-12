@@ -1,0 +1,20 @@
+# Python packages ShortsFactory uses.
+#
+# Press "0 - SETUP.bat" and this gets installed for you, along with Python
+# itself and ffmpeg. This file is here for people who would rather do it by
+# hand, or who already run their own environment:
+#
+#     pip install -r requirements.txt
+
+pillow                 # drawing the screen recordings and moving stills
+faster-whisper         # transcription and subtitles (buttons 3, 11, 14)
+edge-tts               # the free voice, no account needed (button 14)
+
+# Optional offline voice engines, only if you choose them in
+# _library/voice_local.json instead of edge:
+# piper-tts
+# kokoro-onnx
+
+# Not listed on purpose:
+#   ffmpeg  - a program, not a package. SETUP installs it with winget.
+#   Resolve - install it yourself; the scripting API is what we talk to.

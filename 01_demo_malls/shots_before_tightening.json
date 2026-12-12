@@ -1,0 +1,65 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.01,
+    "file": "screen_bcrypt_hash.mp4",
+    "in": 0.0,
+    "note": "Walk through any mall on a Tuesday and half the units have paper on the windows."
+  },
+  {
+    "start": 2.01,
+    "end": 4.019,
+    "file": "screen_npm_audit.mp4",
+    "in": 0.0,
+    "note": "Walk through any mall on a Tuesday and half the units have paper on the windows."
+  },
+  {
+    "start": 4.019,
+    "end": 5.229,
+    "file": "screen_logs_secrets.mp4",
+    "in": 0.0,
+    "note": "The shops did not die."
+  },
+  {
+    "start": 5.229,
+    "end": 6.185,
+    "file": "screen_csp_header.mp4",
+    "in": 0.0,
+    "note": "The shopping moved."
+  },
+  {
+    "start": 6.185,
+    "end": 8.581,
+    "file": "screen_react_component.mp4",
+    "in": 0.0,
+    "note": "Last year more than one order in five was placed on a phone from a sofa at 11 at night."
+  },
+  {
+    "start": 8.581,
+    "end": 9.779,
+    "file": "screen_history_password.mp4",
+    "in": 0.0,
+    "note": "Last year more than one order in five was placed on a phone from a sofa at 11 at night."
+  },
+  {
+    "start": 9.779,
+    "end": 10.977,
+    "file": "screen_login_form.mp4",
+    "in": 0.0,
+    "note": "Last year more than one order in five was placed on a phone from a sofa at 11 at night."
+  },
+  {
+    "start": 10.977,
+    "end": 12.683,
+    "file": "screen_prompt_injection.mp4",
+    "in": 0.0,
+    "note": "The building stayed the same size."
+  },
+  {
+    "start": 12.683,
+    "end": 14.398,
+    "file": "screen_sql_parametrized.mp4",
+    "in": 0.0,
+    "note": "The reason to drive there did not."
+  }
+]

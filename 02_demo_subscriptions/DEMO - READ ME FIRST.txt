@@ -1,0 +1,49 @@
+DEMO 2 - "Subscriptions you forgot about"
+==========================================
+
+The second finished project. Same factory, different script, different
+edit - which is the point.
+
+It is not a template. The cuts, the shot lengths and the caption timings
+all come from what this voice actually says, so two projects never come
+out looking the same.
+
+
+PRESS THIS
+----------
+
+  Resolve Studio    5 - BUILD in Resolve.bat         then type  2
+  Free Resolve      21 - Export timeline file        then type  2
+                    then File > Import > Timeline
+
+Build demo 1 and demo 2 one after the other and put the timelines side
+by side: different number of shots, different rhythm, different caption
+density - from the same settings.
+
+
+WHAT YOU SHOULD SEE
+-------------------
+
+  V7  hook card        V2  tint
+  V6  ~48 captions     V1  b-roll cut to the voice
+  V5  grade            A1  voice
+                       + a render job in Deliver
+
+
+THE PICTURES ARE PLACEHOLDERS
+-----------------------------
+
+Same as demo 1: the b-roll is the bundled screen recordings, so the demo
+builds on a fresh install. For real footage press 9 and type what the
+clips should show, or put your own clips in 02_video. Then delete
+shots.json, press 4, then 5.
+
+
+MAKE IT YOURS
+-------------
+
+  01_voice\text.txt      the script, 40-50 words
+  project.json           every setting - README.txt explains them
+
+Rewrite text.txt, press 14 (free voice), 4 (plan), 5 (build). Three
+buttons and it is your own clip.

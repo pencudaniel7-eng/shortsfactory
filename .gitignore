@@ -1,0 +1,34 @@
+# --- secrets. Bots scan public repos within seconds of a push, and deleting
+#     the commit does not delete the key - only rotating it does.
+_library/*_key.txt
+_library/elevenlabs_key.txt
+_library/pexels_key.txt
+
+# --- what this machine worked out for itself
+_library/_activation.json
+_library/_cai.json
+_library/_durations.json
+_library/python.txt
+_library/python_resolve.txt
+_library/_template.drp
+
+# --- downloaded, not written
+Clips/temp_pexels/
+Clips/_aside/
+_library/music/
+_library/sfx/
+_library/tts/
+
+# --- results and working files
+_render/
+*/_out/
+_library/_kenburns/
+_library/_zoom/
+_tools/
+
+# --- rubbish
+__pycache__/
+*.pyc
+*.pyo
+Thumbs.db
+desktop.ini

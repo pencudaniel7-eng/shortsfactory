@@ -1,0 +1,27 @@
+WHAT IS NOT MINE
+================
+
+The code, the guides, the prompts, the ready-written scripts and the screen
+recordings in Clips\screen_recordings are mine and go out under the MIT
+license in the root of this folder. Everything you make with the factory is
+yours - no attribution, no royalties, no limit.
+
+The factory also TALKS TO things that are not mine, and downloads material
+that is not mine. None of it ships in this repository; it arrives on your
+machine under the license of whoever made it:
+
+  Pexels clips        button 9, with your own free key - Pexels license
+  Mixkit sounds       button 8 - Mixkit license
+  Music               button 7 - the license of whichever source it came
+                      from; these differ track by track, so check before
+                      you publish
+  Voice models        downloaded by edge-tts / faster-whisper on first use,
+                      under their own licenses
+  ElevenLabs          your account, your credits
+  DaVinci Resolve     Blackmagic Design's
+  Fonts               their makers'; the factory uses what is already
+                      installed on your Windows and never redistributes one
+
+Check the source's terms if you are working at scale or for a large client.
+Music with the wrong license is the usual way a clip gets muted on TikTok or
+Reels.

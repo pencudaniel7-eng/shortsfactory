@@ -1,0 +1,60 @@
+DEMO 1 - "The mall is half empty"
+==================================
+
+A finished project, ready to build. Nothing to set up, no keys, no
+downloads. It is here so you can watch the whole thing work once before
+you write anything of your own.
+
+
+PRESS THIS
+----------
+
+  Resolve Studio    5 - BUILD in Resolve.bat         then type  1
+  Free Resolve      21 - Export timeline file        then type  1
+                    then File > Import > Timeline
+
+About 25 seconds. Look in File > Project Manager for the new project.
+
+
+WHAT YOU SHOULD SEE
+-------------------
+
+  V7  the hook card over the first two seconds
+  V6  word-by-word captions, ~50 of them
+  V5  the grade
+  V2  the tint
+  V1  b-roll, cut to the rhythm of the voice
+  A1  the voice, normalised
+      plus a render job waiting in the Deliver page
+
+If all of that is there, your install is fine and the factory works.
+
+
+THE PICTURES ARE PLACEHOLDERS
+-----------------------------
+
+The b-roll comes from the screen clips that ship with the factory - orders
+coming in, carts, sales stats. They sit close to the topic, but a video
+about shopping centres deserves real footage of shopping centres.
+
+That is on purpose: a demo has to build on a fresh install, with no API
+key and nothing downloaded. To see it with real mall footage:
+
+  9 - Download clips by keyword.bat     type  mall, shopping centre
+                                         (free Pexels key, two minutes)
+  or drop your own clips in 02_video
+
+Then delete shots.json, press 4, then 5 - same voice, matching pictures.
+
+
+THE VOICE
+---------
+
+Made with 14 - Generate voice LOCALLY.bat, engine "edge". Free, no
+account, no credits. The text is in 01_voice\text.txt.
+
+Change that text, press 14, then 4, then 5 - and it is a different clip.
+That is the whole loop.
+
+
+README.txt in this folder explains every option in project.json.

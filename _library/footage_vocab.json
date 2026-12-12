@@ -1,0 +1,498 @@
+{
+  "_help": "say = what the voice says, see = what you want on screen, avoid = the other meaning. The score goes up for 'see' and drops hard for 'avoid'. Edit it freely, the file is never overwritten.",
+  "concepts": {
+    "shop": {
+      "say": [
+        "shop",
+        "store",
+        "order",
+        "orders",
+        "product",
+        "products",
+        "sell",
+        "sales",
+        "customers",
+        "cart",
+        "checkout",
+        "delivery",
+        "shipping"
+      ],
+      "see": [
+        "shop",
+        "store",
+        "retail",
+        "shopping",
+        "boutique",
+        "cashier",
+        "package",
+        "box",
+        "delivery",
+        "customer"
+      ],
+      "avoid": []
+    },
+    "food": {
+      "say": [
+        "food",
+        "restaurant",
+        "menu",
+        "dish",
+        "dinner",
+        "lunch",
+        "cook",
+        "cooking",
+        "recipe",
+        "kitchen",
+        "chef",
+        "eat",
+        "pizza",
+        "potatoes"
+      ],
+      "see": [
+        "food",
+        "restaurant",
+        "kitchen",
+        "chef",
+        "cooking",
+        "plate",
+        "meal",
+        "dining",
+        "recipe"
+      ],
+      "avoid": [
+        "pet",
+        "dog"
+      ]
+    },
+    "coffee": {
+      "say": [
+        "coffee",
+        "latte",
+        "espresso",
+        "cafe",
+        "milk",
+        "barista",
+        "cup"
+      ],
+      "see": [
+        "coffee",
+        "cafe",
+        "latte",
+        "espresso",
+        "barista",
+        "cup"
+      ],
+      "avoid": []
+    },
+    "fitness": {
+      "say": [
+        "gym",
+        "workout",
+        "exercise",
+        "training",
+        "fitness",
+        "coach",
+        "run",
+        "running",
+        "weight",
+        "squats",
+        "stretch",
+        "warm"
+      ],
+      "see": [
+        "gym",
+        "fitness",
+        "workout",
+        "exercise",
+        "running",
+        "training",
+        "athlete",
+        "sport"
+      ],
+      "avoid": []
+    },
+    "home": {
+      "say": [
+        "house",
+        "home",
+        "property",
+        "listing",
+        "buyers",
+        "bedroom",
+        "garden",
+        "apartment",
+        "rent",
+        "viewing",
+        "list"
+      ],
+      "see": [
+        "house",
+        "home",
+        "interior",
+        "apartment",
+        "kitchen",
+        "architecture",
+        "property"
+      ],
+      "avoid": []
+    },
+    "money": {
+      "say": [
+        "money",
+        "budget",
+        "savings",
+        "save",
+        "bank",
+        "pay",
+        "payment",
+        "price",
+        "cost",
+        "subscription",
+        "subscriptions",
+        "invoice",
+        "spend",
+        "balance"
+      ],
+      "see": [
+        "money",
+        "bank",
+        "wallet",
+        "card",
+        "payment",
+        "calculator",
+        "finance",
+        "cash"
+      ],
+      "avoid": []
+    },
+    "travel": {
+      "say": [
+        "travel",
+        "trip",
+        "flight",
+        "flights",
+        "holiday",
+        "hotel",
+        "pack",
+        "packing",
+        "bag",
+        "airport",
+        "plane",
+        "fees"
+      ],
+      "see": [
+        "travel",
+        "airport",
+        "suitcase",
+        "plane",
+        "hotel",
+        "beach",
+        "city",
+        "tourist",
+        "map"
+      ],
+      "avoid": []
+    },
+    "beauty": {
+      "say": [
+        "skin",
+        "skincare",
+        "hair",
+        "salon",
+        "beauty",
+        "nails",
+        "makeup",
+        "routine",
+        "cream",
+        "serum",
+        "moisturiser",
+        "sunscreen"
+      ],
+      "see": [
+        "skincare",
+        "beauty",
+        "salon",
+        "hair",
+        "makeup",
+        "spa",
+        "cosmetics"
+      ],
+      "avoid": []
+    },
+    "health": {
+      "say": [
+        "dentist",
+        "doctor",
+        "clinic",
+        "appointment",
+        "teeth",
+        "gums",
+        "health",
+        "sleep",
+        "patient",
+        "check"
+      ],
+      "see": [
+        "clinic",
+        "doctor",
+        "dentist",
+        "health",
+        "medical",
+        "care"
+      ],
+      "avoid": []
+    },
+    "work": {
+      "say": [
+        "work",
+        "meeting",
+        "email",
+        "project",
+        "team",
+        "client",
+        "clients",
+        "office",
+        "deadline",
+        "focus",
+        "plan",
+        "calendar",
+        "invoice"
+      ],
+      "see": [
+        "office",
+        "laptop",
+        "meeting",
+        "team",
+        "desk",
+        "working",
+        "business",
+        "computer"
+      ],
+      "avoid": []
+    },
+    "learning": {
+      "say": [
+        "learn",
+        "learning",
+        "study",
+        "exam",
+        "school",
+        "course",
+        "lesson",
+        "teach",
+        "teaching",
+        "student",
+        "book",
+        "review"
+      ],
+      "see": [
+        "study",
+        "student",
+        "book",
+        "library",
+        "classroom",
+        "writing",
+        "notebook"
+      ],
+      "avoid": []
+    },
+    "social": {
+      "say": [
+        "post",
+        "video",
+        "views",
+        "followers",
+        "comments",
+        "content",
+        "creator",
+        "social",
+        "reels",
+        "tiktok",
+        "instagram",
+        "hook",
+        "caption",
+        "follow"
+      ],
+      "see": [
+        "phone",
+        "smartphone",
+        "creator",
+        "camera",
+        "filming",
+        "influencer",
+        "scrolling"
+      ],
+      "avoid": []
+    },
+    "phone": {
+      "say": [
+        "app",
+        "phone",
+        "notification",
+        "message",
+        "messages",
+        "text",
+        "screen",
+        "online",
+        "website",
+        "link"
+      ],
+      "see": [
+        "phone",
+        "smartphone",
+        "app",
+        "screen",
+        "notification",
+        "texting",
+        "mobile"
+      ],
+      "avoid": []
+    },
+    "pets": {
+      "say": [
+        "dog",
+        "dogs",
+        "puppy",
+        "cat",
+        "pet",
+        "pets",
+        "groom",
+        "grooming",
+        "vet",
+        "walk",
+        "paws",
+        "nails"
+      ],
+      "see": [
+        "dog",
+        "puppy",
+        "cat",
+        "pet",
+        "animal",
+        "grooming",
+        "vet"
+      ],
+      "avoid": []
+    },
+    "car": {
+      "say": [
+        "car",
+        "cars",
+        "detail",
+        "detailing",
+        "interior",
+        "wash",
+        "seats",
+        "vents",
+        "mats"
+      ],
+      "see": [
+        "car",
+        "vehicle",
+        "interior",
+        "driving",
+        "garage"
+      ],
+      "avoid": []
+    },
+    "cleaning": {
+      "say": [
+        "clean",
+        "cleaning",
+        "oven",
+        "wipe",
+        "scrub",
+        "tidy",
+        "chores",
+        "vinegar",
+        "soda"
+      ],
+      "see": [
+        "cleaning",
+        "clean",
+        "housekeeping",
+        "sponge",
+        "spray"
+      ],
+      "avoid": []
+    },
+    "photo": {
+      "say": [
+        "photo",
+        "photos",
+        "camera",
+        "picture",
+        "lens",
+        "light",
+        "shoot",
+        "photography",
+        "flash"
+      ],
+      "see": [
+        "camera",
+        "photographer",
+        "photography",
+        "lens",
+        "photo",
+        "studio"
+      ],
+      "avoid": []
+    },
+    "growth": {
+      "say": [
+        "growth",
+        "grow",
+        "more",
+        "increase",
+        "results",
+        "numbers",
+        "goal",
+        "busy",
+        "busiest",
+        "sold"
+      ],
+      "see": [
+        "chart",
+        "graph",
+        "analytics",
+        "growth",
+        "dashboard",
+        "success"
+      ],
+      "avoid": []
+    },
+    "time": {
+      "say": [
+        "minutes",
+        "seconds",
+        "hour",
+        "hours",
+        "morning",
+        "night",
+        "tonight",
+        "tomorrow",
+        "day",
+        "week",
+        "routine",
+        "monday",
+        "sunday"
+      ],
+      "see": [
+        "clock",
+        "time",
+        "morning",
+        "sunrise",
+        "calendar",
+        "watch",
+        "alarm"
+      ],
+      "avoid": []
+    }
+  },
+  "scoring": {
+    "see_hit": 3.0,
+    "direct_hit": 2.0,
+    "avoid_hit": -6.0,
+    "min_score": 1.0
+  }
+}

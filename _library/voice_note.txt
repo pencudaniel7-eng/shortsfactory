@@ -1,0 +1,40 @@
+PUT THE VOICE HERE
+==================
+
+Two ways to do it. Both end up in the same place: this folder.
+
+
+WAY 1 - you make the voice yourself in ElevenLabs (full control)
+-----------------------------------------------------------------
+
+1. Open 00_script.txt in the folder above and copy the text under
+   VOICEOVER.
+2. Paste it into elevenlabs.io, pick your voice and your settings.
+3. Download the mp3 and drop it HERE. The name does not matter.
+4. Press "3 - Transcribe the voice to SRT.bat" and type the project number.
+   It writes the subtitles into 04_srt.
+5. Press "5 - BUILD in Resolve.bat".
+
+This way you spend no API credits and you can use any voice you like,
+including the professional ones from the Voice Library, which the API blocks
+on a free account.
+
+
+WAY 2 - you let the script generate the voice
+----------------------------------------------
+
+Press "11 - Generate voice with ElevenLabs.bat" and type the project number.
+It takes the text from text.txt, sends it to ElevenLabs, saves the mp3 here
+and transcribes it automatically. This spends credits from your account.
+
+Or press "14 - Generate voice LOCALLY.bat" - same result, no credits, and it
+runs on your own machine.
+
+
+THE FILES IN THIS FOLDER
+------------------------
+
+text.txt            the text for way 2. If you bring your own mp3, ignore it.
+text_original.txt   the text before the hook was rewritten, for reference.
+*.mp3 / *.wav       the voice. One file only. If there are several, it takes
+                    the first one alphabetically.

@@ -1,0 +1,58 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.593,
+    "file": "screen_product_search.mp4",
+    "in": 0,
+    "note": "One in five units in that mall has paper on the windows, and the sign still says temporarily closed."
+  },
+  {
+    "start": 2.593,
+    "end": 5.186,
+    "file": "screen_cart_reminder.mp4",
+    "in": 0,
+    "note": "One in five units in that mall has paper on the windows, and the sign still says temporarily closed."
+  },
+  {
+    "start": 5.186,
+    "end": 6.417,
+    "file": "screen_shop_orders.mp4",
+    "in": 0,
+    "note": "The shops did not die."
+  },
+  {
+    "start": 6.417,
+    "end": 7.332,
+    "file": "screen_order_list.mp4",
+    "in": 0,
+    "note": "The shopping moved."
+  },
+  {
+    "start": 7.332,
+    "end": 9.537,
+    "file": "screen_customer_chat.mp4",
+    "in": 0,
+    "note": "More than a fifth of orders now get placed on a phone from a sofa at eleven at night."
+  },
+  {
+    "start": 9.537,
+    "end": 11.741,
+    "file": "screen_review_alerts.mp4",
+    "in": 0,
+    "note": "More than a fifth of orders now get placed on a phone from a sofa at eleven at night."
+  },
+  {
+    "start": 11.741,
+    "end": 13.429,
+    "file": "screen_revenue_week.mp4",
+    "in": 0,
+    "note": "The building stayed the same size."
+  },
+  {
+    "start": 13.429,
+    "end": 15.166,
+    "file": "screen_website_visitors.mp4",
+    "in": 0,
+    "note": "The reason to drive there did not."
+  }
+]

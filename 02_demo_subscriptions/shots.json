@@ -1,0 +1,72 @@
+[
+  {
+    "start": 0.0,
+    "end": 1.679,
+    "file": "screen_subscriptions.mp4",
+    "in": 0,
+    "note": "You are paying for four things right now that you forgot you signed up for."
+  },
+  {
+    "start": 1.679,
+    "end": 3.357,
+    "file": "screen_bank_alerts.mp4",
+    "in": 0,
+    "note": "You are paying for four things right now that you forgot you signed up for."
+  },
+  {
+    "start": 3.357,
+    "end": 5.065,
+    "file": "screen_budget_month.mp4",
+    "in": 0,
+    "note": "The average person carries 12 subscriptions and can name seven."
+  },
+  {
+    "start": 5.065,
+    "end": 6.772,
+    "file": "screen_money_reset.mp4",
+    "in": 0,
+    "note": "The average person carries 12 subscriptions and can name seven."
+  },
+  {
+    "start": 6.772,
+    "end": 8.761,
+    "file": "screen_invoices.mp4",
+    "in": 0,
+    "note": "Open your bank app, search the word monthly, and read the last 90 days."
+  },
+  {
+    "start": 8.761,
+    "end": 10.751,
+    "file": "screen_app_alerts.mp4",
+    "in": 0,
+    "note": "Open your bank app, search the word monthly, and read the last 90 days."
+  },
+  {
+    "start": 10.751,
+    "end": 12.004,
+    "file": "screen_dashboard.mp4",
+    "in": 0,
+    "note": "Most people cancel two in the first 10 minutes."
+  },
+  {
+    "start": 12.004,
+    "end": 13.257,
+    "file": "screen_food_search.mp4",
+    "in": 0,
+    "note": "Most people cancel two in the first 10 minutes."
+  },
+  {
+    "start": 13.257,
+    "end": 14.571,
+    "file": "screen_table_booking_chat.mp4",
+    "in": 0,
+    "note": "That is a dinner out, every month, for nothing."
+  },
+  {
+    "start": 14.571,
+    "end": 15.885,
+    "file": "screen_reservations.mp4",
+    "in": 0,
+    "note": "That is a dinner out, every month, for nothing."
+  }
+]
